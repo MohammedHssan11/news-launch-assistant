@@ -1,0 +1,13 @@
+Content Licensing Strategy
+
+- Content sourced exclusively through licensed publisher APIs
+- Agreements signed with 12 publishers
+- API rate limits and usage terms enforced programmatically
+- No web scraping allowed at any stage
+- Legal review completed for all contracts
+
+Risk:
+- Publisher API downtime
+
+Mitigation:
+- Multi-source fallback strategy

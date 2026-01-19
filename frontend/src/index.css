@@ -1,0 +1,199 @@
+/* =========================
+   Global Theme
+========================= */
+:root {
+  --bg-main: #0f172a;
+  --bg-panel: #020617;
+  --bg-hover: #1e293b;
+  --bg-card: #020617;
+
+  --text-main: #e5e7eb;
+  --text-muted: #94a3b8;
+  --accent: #6366f1;
+
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: var(--text-main);
+  background-color: var(--bg-main);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================
+   Base Elements
+========================= */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg-main);
+}
+
+a {
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  opacity: 0.85;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+  font-weight: 600;
+}
+
+/* =========================
+   Layout
+========================= */
+.app-layout {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* =========================
+   Sidebar (History)
+========================= */
+.sidebar {
+  width: 280px;
+  background: var(--bg-panel);
+  padding: 16px;
+  overflow-y: auto;
+  border-right: 1px solid #020617;
+}
+
+.sidebar h3 {
+  margin-bottom: 16px;
+  font-size: 1.1em;
+}
+
+/* History Item */
+.history-item {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.history-item:hover {
+  background: var(--bg-hover);
+}
+
+.history-item.active {
+  background: var(--bg-hover);
+  border-left: 3px solid var(--accent);
+}
+
+.history-item strong {
+  display: block;
+  font-size: 0.95em;
+}
+
+.history-item .time {
+  font-size: 0.75em;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* =========================
+   Main Panel
+========================= */
+.main-panel {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  background: var(--bg-main);
+}
+
+/* =========================
+   Cards / Sections
+========================= */
+.card {
+  background: var(--bg-card);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* =========================
+   Buttons
+========================= */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 0.95em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--bg-hover);
+  color: var(--text-main);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+button:hover {
+  background-color: #334155;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =========================
+   Inputs
+========================= */
+input,
+textarea,
+select {
+  width: 100%;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  padding: 10px;
+  color: var(--text-main);
+  font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* =========================
+   Scrollbar (Optional)
+========================= */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .main-panel {
+    padding: 16px;
+  }
+}

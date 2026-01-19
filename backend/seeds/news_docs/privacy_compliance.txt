@@ -1,0 +1,16 @@
+Privacy & Compliance Readiness
+
+GDPR and CCPA compliance checklist completed:
+
+- Explicit user consent implemented using opt-in flows
+- Consent records stored with timestamp and purpose
+- Data minimization enforced (only email + preferences)
+- Right-to-access and right-to-erasure APIs tested
+- Automated compliance tests integrated into CI pipeline
+- Legal compliance review approved on 2025-11-15
+
+Residual Risk:
+- Medium (continuous regulatory updates)
+
+Mitigation:
+- Quarterly compliance audits
